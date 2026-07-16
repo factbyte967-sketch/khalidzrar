@@ -1,0 +1,246 @@
+{
+  "courses": [
+    {
+      "id": "course-1",
+      "courseName": "Noorani Qaida",
+      "duration": "3 Months",
+      "fee": 1500,
+      "admissionFee": 500,
+      "description": "Foundation course focusing on learning correct pronunciation of Arabic letters and basic articulation rules necessary for reading Quranic script.",
+      "imageUrl": "https://images.unsplash.com/photo-1609599006353-e629f1d40845?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "course-2",
+      "courseName": "Nazira Quran",
+      "duration": "12 Months",
+      "fee": 2000,
+      "admissionFee": 1000,
+      "description": "Comprehensive reading practice to develop high fluency, accurate word connections, and proper flow when reading the entire Quran.",
+      "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "course-3",
+      "courseName": "Hifz-ul-Quran",
+      "duration": "36 Months",
+      "fee": 3000,
+      "admissionFee": 1500,
+      "description": "Strictly structured Quran memorization program led by experienced Hafiz teachers with detailed weekly review tracking.",
+      "imageUrl": "https://images.unsplash.com/photo-1597935258735-e254c1839512?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "course-4",
+      "courseName": "Tajweed",
+      "duration": "6 Months",
+      "fee": 2000,
+      "admissionFee": 1000,
+      "description": "In-depth masterclass of the Rules of Tajweed (Makharij, Sifaat, Madd, etc.) to beautify recitation and avoid spoken errors.",
+      "imageUrl": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "course-5",
+      "courseName": "Translation of Quran",
+      "duration": "18 Months",
+      "fee": 2500,
+      "admissionFee": 1000,
+      "description": "Literal word-for-word and contextual translation of the Holy Quran to build direct understanding of the Divine message.",
+      "imageUrl": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "course-6",
+      "courseName": "Tafseer Quran",
+      "duration": "24 Months",
+      "fee": 2500,
+      "admissionFee": 1000,
+      "description": "Deep academic exegesis of the Quranic chapters, exploring historical context, core theological concepts, and legislative rulings.",
+      "imageUrl": "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "course-7",
+      "courseName": "40 Hadith Course",
+      "duration": "3 Months",
+      "fee": 1500,
+      "admissionFee": 500,
+      "description": "Engaging lessons on the core prophetic traditions covering ethics, spiritual purification, social responsibilities, and acts of worship.",
+      "imageUrl": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "course-8",
+      "courseName": "One Year Alim Course",
+      "duration": "12 Months",
+      "fee": 4000,
+      "admissionFee": 2000,
+      "description": "Condensed study of classical Arabic, Fiqh (jurisprudence), Hadith, and Islamic beliefs tailored for busy professionals.",
+      "imageUrl": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "course-9",
+      "courseName": "Four Year Dars-e-Nizami",
+      "duration": "48 Months",
+      "fee": 5000,
+      "admissionFee": 3000,
+      "description": "Comprehensive scholarship degree covering advanced classical Arabic, theology, syntax, logic, philosophy, and jurisprudence.",
+      "imageUrl": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&q=80&w=800"
+    }
+  ],
+  "students": [
+    {
+      "rollNumber": "AOU-2026-001",
+      "studentName": "Muhammad Ali",
+      "fatherName": "Ahmad Ali",
+      "cnic": "35201-1234567-1",
+      "course": "Tajweed",
+      "session": "2026",
+      "phone": "0300-1234567",
+      "email": "ali@example.com",
+      "status": "Active"
+    },
+    {
+      "rollNumber": "AOU-2026-002",
+      "studentName": "Fatima Khan",
+      "fatherName": "Sajid Khan",
+      "cnic": "35202-9876543-2",
+      "course": "Hifz-ul-Quran",
+      "session": "2026",
+      "phone": "0311-7654321",
+      "email": "fatima@example.com",
+      "status": "Active"
+    },
+    {
+      "rollNumber": "AOU-2026-003",
+      "studentName": "Ayesha Bibi",
+      "fatherName": "Tariq Mahmood",
+      "cnic": "35201-1111111-2",
+      "course": "Translation of Quran",
+      "session": "2025",
+      "phone": "0333-1234567",
+      "email": "ayesha@example.com",
+      "status": "Completed"
+    }
+  ],
+  "results": [
+    {
+      "id": "res-1",
+      "rollNumber": "AOU-2026-001",
+      "subjects": [
+        { "subject": "Tajweed Rules", "marks": 88, "totalMarks": 100, "grade": "A" },
+        { "subject": "Practical Recitation", "marks": 92, "totalMarks": 100, "grade": "A+" },
+        { "subject": "Makharij Articulation", "marks": 85, "totalMarks": 100, "grade": "A" }
+      ],
+      "remarks": "Excellent learner with great dedication to proper pronunciation and rules."
+    },
+    {
+      "id": "res-2",
+      "rollNumber": "AOU-2026-002",
+      "subjects": [
+        { "subject": "Surah Al-Baqarah Memorization", "marks": 95, "totalMarks": 100, "grade": "A+" },
+        { "subject": "Daily Revision Recital", "marks": 91, "totalMarks": 100, "grade": "A+" }
+      ],
+      "remarks": "Exceptional auditory retention, perfect pronunciation during revision tests."
+    },
+    {
+      "id": "res-3",
+      "rollNumber": "AOU-2026-003",
+      "subjects": [
+        { "subject": "Quranic Vocabulary", "marks": 76, "totalMarks": 100, "grade": "B" },
+        { "subject": "Conceptual Tafseer", "marks": 84, "totalMarks": 100, "grade": "A" }
+      ],
+      "remarks": "Highly diligent, exhibits deep respect for Quranic meanings and implications."
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-1",
+      "title": "Admissions Open - Fall Session 2026",
+      "description": "Enrollment is now officially open for our online Hifz, Tajweed, and Alim classes. Register today to lock in your preferred schedule with international certified Qaris.",
+      "date": "2026-07-15"
+    },
+    {
+      "id": "ann-2",
+      "title": "Annual Quran Recitation Competition",
+      "description": "The online 'Husn-e-Qira'at' competition is scheduled for August 5, 2026. Cash prizes, decorative shields, and certificates of completion will be awarded. Contact admin to register.",
+      "date": "2026-07-10"
+    },
+    {
+      "id": "ann-3",
+      "title": "Extended Student Support & Free Trials Available",
+      "description": "We are proud to introduce a 3-day free trial for all newcomers to match them with the best teacher for their learning style. Spread the word to friends and family!",
+      "date": "2026-07-01"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=800",
+      "title": "Holy Quran on Wood Stand"
+    },
+    {
+      "id": "gal-2",
+      "imageUrl": "https://images.unsplash.com/photo-1597935258735-e254c1839512?auto=format&fit=crop&q=80&w=800",
+      "title": "Islamic Architectural Symmetry"
+    },
+    {
+      "id": "gal-3",
+      "imageUrl": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&q=80&w=800",
+      "title": "Beautiful Mosque Minarets"
+    },
+    {
+      "id": "gal-4",
+      "imageUrl": "https://images.unsplash.com/photo-1609599006353-e629f1d40845?auto=format&fit=crop&q=80&w=800",
+      "title": "Detailed Calligraphy in Scriptures"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "name": "Kamran Sheikh",
+      "course": "Tajweed Course Graduate",
+      "text": "The teachers here are amazingly skilled. Correcting my pronunciation from the ground up completely changed the beauty of my daily prayers. Highly recommended!",
+      "rating": 5
+    },
+    {
+      "id": "test-2",
+      "name": "Nadia Malik",
+      "course": "Parent of Fatima Khan",
+      "text": "My daughter is doing Hifz online from London. The level of care, timing flexibility, and monthly reports keep us very well connected to her memorization journey.",
+      "rating": 5
+    },
+    {
+      "id": "test-3",
+      "name": "Zubair Hashmi",
+      "course": "Alim Course Student",
+      "text": "Being a professional software developer, I thought finding time for Islamic scholars' training would be impossible. This academy's flexible layout made it accessible.",
+      "rating": 5
+    }
+  ],
+  "contactInfo": {
+    "email": "khalidzrar100@gmail.com",
+    "whatsapp": "03176395007",
+    "phone": "+923176395007",
+    "address": "Online Academy, Sector G-11, Islamabad, Pakistan",
+    "facebookUrl": "https://facebook.com/uloomislamyia",
+    "youtubeUrl": "https://youtube.com/uloomislamyia"
+  },
+  "homepageSlider": [
+    {
+      "id": "slide-1",
+      "imageUrl": "https://images.unsplash.com/photo-1597935258735-e254c1839512?auto=format&fit=crop&q=80&w=1600",
+      "title": "Online Uloom Islamyia Academy",
+      "subtitle": "Discover the beauty of Quranic knowledge with certified teachers from the comfort of your home."
+    },
+    {
+      "id": "slide-2",
+      "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=1600",
+      "title": "Learn Tajweed & Memorize Quran",
+      "subtitle": "Interactive 1-on-1 sessions designed for kids, adults, and busy professionals of all ages."
+    }
+  ],
+  "config": {
+    "adminUsername": "admin",
+    "adminPassword": "admin123",
+    "cloudinaryCloudName": "",
+    "cloudinaryApiKey": "713539517383292",
+    "cloudinaryApiSecret": "1pdl7-ByHQ0nnPH1Vp5C6XS26bU",
+    "cloudinaryPreset": "",
+    "googleAppsScriptUrl": ""
+  }
+}

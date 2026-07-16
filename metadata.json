@@ -1,0 +1,6 @@
+{
+  "name": "Online Uloom Islamyia Academy",
+  "description": "A modern, responsive website for Online Uloom Islamyia Academy with a beautiful green, white, and gold Islamic theme. Features student result searches, fee structures, interactive courses, and a fully functional secure admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

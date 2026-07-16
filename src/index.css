@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Brand Theme Colors matching the Professional Polish Guidelines */
+  --color-brand-green: #064E3B;
+  --color-brand-green-hover: #053F30;
+  --color-brand-gold: #C5A021;
+  --color-brand-gold-dark: #A6861B;
+  --color-brand-bg: #FDFBF7;
+  --color-brand-bg-dark: #071914;
+  --color-brand-text: #1A2E26;
+  --color-brand-text-dark: #E6F0EB;
+  --color-brand-border: #E5E0D5;
+  --color-brand-border-dark: #1E332A;
+
+  /* Custom Animations and Keyframes */
+  --animate-fade-in: fadeIn 0.4s ease-out forwards;
+  --animate-slide-in: slideIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes slideIn {
+    from { transform: translateY(12px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+}
+
+/* Arabesque Background Pattern for premium Islamic geometry texture */
+.bg-arabesque {
+  background-image: url('https://www.transparenttextures.com/patterns/arabesque.png');
+}
+
+/* Custom Scrollbar styling for a high-quality dashboard experience */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(197, 160, 33, 0.2);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(197, 160, 33, 0.4);
+}
+
+/* Glassmorphism helpers */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--color-brand-border);
+}
+
+.dark .glass-panel {
+  background: rgba(6, 78, 59, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--color-brand-border-dark);
+}
+
+/* Smooth HTML interactions */
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+code, pre, .font-mono {
+  font-family: var(--font-mono);
+}
+
